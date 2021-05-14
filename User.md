@@ -3,7 +3,7 @@
 
  method: 
  - `1`: đăng kí bình thường.
- - `2`: đăng nhập qua google.
+ - `2`: đăng kí qua google.
  - body:
 ```
 {
@@ -21,6 +21,17 @@
 
 ### login
  - POST /user/login/{loginMethod}
+ loginMethod: 
+ - `1`: đăng nhập bình thường.
+ - `2`: đăng nhập qua google.
+ - body:
+```
+{
+"phone":"01663036577", --> optional nếu email available
+"password":"password", --> empty nếu method = 2
+"email":"test@gmail.com" --> optional nếu phone available
+}
+```
 
 ### updateAvatar
  - POST /user/v2/update/avatar
