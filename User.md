@@ -1,34 +1,48 @@
-### Insert Affiliation Mass Restriction
+### register
+ - POST /user/{method}
 
-- POST /v1/staff/affiliations/mass-restriction
+### login
+ - POST /user/login/{loginMethod}
 
-- [**V1 Request Signature**](https://github.com/interspace-obs/gurkha/wiki/Signing-API-Requests) needed
+### updateAvatar
+ - POST /user/v2/update/avatar
 
-  - Request:
-```
-{
-	"campaignIds": [1,2],  (required)
-	"publisherIds": [3,4],  (require publisherIds or siteIds)
-	"siteIds": [],  (require publisherIds or siteIds)
-	"countryCode": "ID",  (required)
-	"includeCampaignIds": true,  (required)
-	"restrictionType": "PUBLISHER", (required)
-}
-```
-  - `restrictionType`
-```javascript
-    PUBLISHER,
-    SITE
-```
+### changePassword
+ - POST /user/v2/changePassword
 
-- Response:
-```
-Status Code: 200 OK
-```
-```
-{
-	"campaignIds": [1,2],  
-	"publisherIds": [3,4],  
-	"siteIds": []
-}
-```
+### findUser
+ - POST /user/v2/find-user/{phone}
+
+### addGroup
+ - POST /user/v2/add-group/{friendId}/{roomKey}
+
+### getUserkey
+ - GET /user/v2/getUserkey
+
+### user
+ - GET /user/check/{phone}
+
+### getFriends
+ - POST /user/v2/get-friends
+
+### addNote
+ - POST /user/v2/add-note
+
+### getUser
+ - GET /user/v2/user-info
+
+### getFriendsRequest
+ - POST /user/v2/get-friends-request
+
+### acceptFriendRequest
+ - POST /user/v2/accept-friend-request/{friendKey}
+
+### sendFriendRequest
+ - POST /user/v2/send-friend-request/{friendId}
+
+### sendFriendRequestWithKey
+ - POST /user/v2/send-friend-request-by-key/{friendKey}
+
+### getNote
+ - GET /user/v2/get-note
+
