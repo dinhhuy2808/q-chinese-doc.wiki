@@ -1,6 +1,24 @@
 ### register
  - POST /user/{method}
 
+ method: 
+ - `1`: đăng kí bình thường.
+ - `2`: đăng nhập qua google.
+ - body:
+```
+{
+"phone":"01663036577",
+"name":"test",
+"accountType":2,
+"password":"password", --> empty nếu method = 2
+"email":"test@gmail.com"
+}
+```
+ - response:
+ 1. 201: phone tồn tại.
+ 1. 202: email tồn tại.
+ 2. 200: success.
+
 ### login
  - POST /user/login/{loginMethod}
 
