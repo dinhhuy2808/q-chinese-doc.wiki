@@ -177,21 +177,128 @@
 
 ```
 
-### echo
- - POST /quiztestUpload
-
-### getTestsSummary
- - GET /quiztests-summary/{hsk}
+### Get Test Summary
+ - GET /quiz/tests-summary/{hsk}
+- response
+```
+{"countTests":6,
+"currentEligibleTest":6,
+"totalTestByHsk":0}
+```
 
 ### checkResult
  - GET /quiz/v2/checkResult/{hsk}/{test}/{type}/{time}
+ {hsk}: 1,2,3,4,5,6
+ {test}: test number
+ {type}: QUIZ, TEST
+ {time}: second
 
-### uploadFile
- - POST /quiz/upload
+- response:
+```
+{
+	"resultDetail": {
+		"hsk": 2,
+		"test": 2,
+		"score": 0,
+		"rate": 0.0,
+		"answers": [
+			{
+				"number": 1,
+				"correctAnswer": "A",
+				"userAnswer": ""
+			},
+			...
+		],
+		"listenRate": "0/35",
+		"readRate": "0/25"
+	},
+	"questionDescription": [
+		{
+			"type": "1",
+			"number": "1",
+			"header": "<div class=\"field-image\"> \n <img src=\"http://f.hskcdn.com/cms/res/180123/2-7-1.jpg\" alt=\"\"> \n</div> \n<div class=\"field-audio\"> \n <audio controls controlslist=\"nodownload\"> \n  <source src=\"http://f.hskcdn.com/old/web/34/67/415/audio/topic/19692.mp3\" type=\"audio/mpeg\"> Your browser does not support the audio element. \n </audio>\n <div> <button class=\"btn\"><img src=\"assets/images/numbers/undo.svg\" onclick=\"previous(this)\" alt=\"\" width=\"30px\" height=\"30px\"></button> <button class=\"btn mr-4\"><img src=\"assets/images/numbers/redo.svg\" onclick=\"next(this)\" alt=\"\" width=\"30px\" height=\"30px\"></button> \n </div>  \n <br> \n</div> \n<div class=\"text-center field-subject ans-hide\"> \n <p class=\"pinyin\"><ruby><span>åˆ«</span><rt class=\"d-none\">BiÃ©</rt><span>è¯´è¯ï¼Œå„¿å­</span><rt class=\"d-none\">shuÅhuÃ ï¼ŒÃ©rzi</rt><span>åœ¨</span><rt class=\"d-none\">zÃ i</rt><span>ç¡è§‰ã€‚</span><rt class=\"d-none\">shuÃ¬jiÃ o.</rt></ruby></p> \n</div>",
+			"body": [
+				{
+					"number": "1",
+					"value": {
+						"A": "<i class=\"fa fa-check\"></i>",
+						"B": "<i class=\"fa fa-times\"></i>"
+					}
+				}
+			],
+			"category": "NGHE"
+		},
+		...
+	],
+	"isPromote": false,
+	"time": 0
+}
+```
 
-### getQuizSummary
- - GET /quiz/v2/quiz-history/{hsk}/{lesson}
-
-### getAllQuizSummary
+### get All Course Lesson Summary
  - GET /quiz/v2/all-quiz-history/{hsk}
-
+- response
+```
+[
+	{
+		"lesson": 1,
+		"isFinished": false
+	},
+	{
+		"lesson": 2,
+		"isFinished": true
+	},
+	{
+		"lesson": 3,
+		"isFinished": false
+	},
+	{
+		"lesson": 4,
+		"isFinished": false
+	},
+	{
+		"lesson": 5,
+		"isFinished": false
+	},
+	{
+		"lesson": 6,
+		"isFinished": false
+	},
+	{
+		"lesson": 7,
+		"isFinished": false
+	},
+	{
+		"lesson": 8,
+		"isFinished": false
+	},
+	{
+		"lesson": 9,
+		"isFinished": false
+	},
+	{
+		"lesson": 10,
+		"isFinished": false
+	},
+	{
+		"lesson": 11,
+		"isFinished": false
+	},
+	{
+		"lesson": 12,
+		"isFinished": false
+	},
+	{
+		"lesson": 13,
+		"isFinished": false
+	},
+	{
+		"lesson": 14,
+		"isFinished": false
+	},
+	{
+		"lesson": 15,
+		"isFinished": false
+	}
+]
+```
