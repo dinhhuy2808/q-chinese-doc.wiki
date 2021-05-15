@@ -1,37 +1,85 @@
 ### delete
  - GET /dictionary/v2/delete/{tab}
+ {tab}: tab name
+- response: true, false.
 
-### filter
- - GET /dictionaryread/{hantu}
+### Get word audio stream
+ - GET /dictionary/read/{hantu}
+- response: stream buffer of audio.
 
-### addWordsToUserDictionaryFromDictionary
+### add word to tab.
  - POST /dictionary/v2/addWordsToUserDictionaryFromDictionary/{tab}/{where}
 
-### getCourseDic
- - POST /dictionarygetCourseDic
-
-### translateByWord
+### get Course Dictionary
+ - POST /dictionary/getCourseDic
+- body: 
+```
+{
+   "hsk":1,
+   "lesson": "1",
+   "part":"1"
+}
+```
+- response:
+```
+[
+	{
+		"id": 6884,
+		"hantu": "ç”Ÿç—…",
+		"pinyin": "shÄ“ngbÃ¬ng",
+		"nghia1": "sinh bá»‡nh, bá»‹ á»‘m",
+		"hsk": 2,
+		"lesson": "2",
+		"part": "1"
+	},
+	...
+]
+```
+### translate By Word
  - GET /dictionary/v2/translate/{word}
-
-### splitWord
- - POST /dictionarysplit-word/{word}
+- response:
+```
+{
+	"id": 9871,
+	"hantu": "æ—©",
+	"pinyin": "zÇŽo",
+	"nghia1": "sá»›m",
+	"hanviet": "",
+	"hsk": 0,
+	"standart": 0,
+	"popular": 0
+}
+```
 
 ### getUserTabs
  - POST /dictionary/v2/getUserTabs
 
-### getNonUserTabs
- - POST /dictionarygetNonUserTabs
+- response:
+```
+{"values":["Từ vựng tiêu chuẩn","Từ vựng thông dụng","test"]}
+```
 
-### addToUserDictionary
+### add To User Dictionary
  - POST /dictionary/v2/addToUserDictionary/{id}/{tab}/{where}
+{id}:word id
+{tab}:add to target tab
+{where}: place of word to add
+
+- response: true, false.
 
 ### deleteUserDictionary
  - POST /dictionary/v2/user-dictionary/delete
-
-### findWordsByKeyWord
+- body: 
+```
+{
+   "wordIds":"1,2,3,4",
+   "tab":"tab name"
+}
+```
+### find Words By KeyWord (Don't use)
  - POST /dictionary/v2/find-words-by-key/{keyWord}
 
-### getUserDictionary
+### Get User Dictionary
  - POST /dictionary/v2/getUserDictionary/{tab}
 
 ### addWordsToUserDictionary
