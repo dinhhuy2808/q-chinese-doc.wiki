@@ -32,28 +32,85 @@
 "email":"test@gmail.com" --> optional nếu phone available
 }
 ```
-
-### updateAvatar
+- Response:
+```
+{
+"phone":"01663036577",
+"name":"name",
+"email":"test@gmail.com",
+"token":"..." -> JWT token
+}
+```
+### Update Avatar
  - POST /user/v2/update/avatar
+ - body (PLAIN TEXT): base 64 image
 
 ### changePassword
  - POST /user/v2/changePassword
-
-### findUser
+ - body:
+```
+{
+"password":"oldPassword",
+"newPassword":"newPassword",
+"verify":"verifyNewPassword"
+}
+```
+ - response:
+```
+"code": {code},
+"message":"message
+```
+{code}:
+- 202: password không đúng.
+- 203: server error.
+- 200: success.
+### Find Friend By Phone
  - POST /user/v2/find-user/{phone}
+- response:
+```
+"userKey":"userKey",
+"name":"name",
+"isFriend":true,
+"avatar":"base64"
+```
 
-### addGroup
+### Add To Group
  - POST /user/v2/add-group/{friendId}/{roomKey}
 
-### getUserkey
+### Get User Key
  - GET /user/v2/getUserkey
-
-### user
+- response:
+```
+"key":"userKey"
+``
+### Check User By Phone
  - GET /user/check/{phone}
+- response:`true` or `false`
 
-### getFriends
+
+### Get Friend List
  - POST /user/v2/get-friends
-
+- response:
+```
+[
+   {
+     "roomKey":"roomKey",
+     "roomName":"roomName",
+     "avatar":"base64",
+     "unread": 3 -> unread messages
+     "userKey":"userKey",
+     "isAccept":false          
+   },
+   {
+     "roomKey":"roomKey",
+     "roomName":"roomName",
+     "avatar":"base64",
+     "unread": 3 -> unread messages
+     "userKey":"userKey",
+     "isAccept":false   
+   }
+]
+```
 ### addNote
  - POST /user/v2/add-note
 
