@@ -234,6 +234,54 @@
 	"time": 0
 }
 ```
+### get Quiz History Summary
+ - GET /quiz/v2/quiz-history/{hsk}/{lesson}
+- response
+```
+[
+	{
+		"resultDetail": {
+			"hsk": 4,
+			"test": 1,
+			"score": 0,
+			"rate": 0.0,
+			"answers": [
+				{
+					"number": 1,
+					"correctAnswer": "B",
+					"userAnswer": ""
+				},
+				...
+			],
+			"listenRate": "0/22",
+			"readRate": "0/21"
+		},
+		"questionDescription": [
+			{
+				"type": "1",
+				"number": "1",
+				"header": "<div class=\"qustion\"><div class=\"field-number\"></div> <div class=\"field-image\">  <img src=\"\" alt=\"\"> </div> <div class=\"field-audio\">  <audio controls=\"\" controlsList=\"nodownload\"> \r\n  <source src=\"http://103.92.29.71:8081/audios/BT/4/01 - GiÃ¡o trÃ¬nh chuáº©n HSK 4 - SBT - question 2.mp3\" type=\"audio/mpeg\"> Your browser does not support the audio element. \r\n</audio>\r\n<div>\r\n   <button class=\"btn\" ><img src=\"assets/images/numbers/undo.svg\" onclick=\"previous(this)\" alt=\"\"  width=\"30px\" height=\"30px\"></button>\r\n   <button class=\"btn mr-4\" ><img src=\"assets/images/numbers/redo.svg\" onclick=\"next(this)\" alt=\"\" width=\"30px\" height=\"30px\"></button>\r\n</div> </div> <div class=\"text-justify field-subject\">  <p class=\"pinyin\"></p> </div></div>",
+				"body": [
+					{
+						"number": "1",
+						"header": "â˜… ä»–ä»¬ä¿©æ˜¯åœ¨å…¬å¸è®¤è¯†çš„ã€‚",
+						"value": {
+							"A": "<div><i class=\"fa fa-check\"></i></div>",
+							"B": "<div><i class=\"fa fa-times\"></i></div>"
+						}
+					}
+				],
+				"category": "NGHE",
+				"listenContent": "æˆ‘å’Œä»–æ˜¯åœ¨æœ‹å‹å®¶é‡Œè®¤è¯†çš„ï¼Œè™½ç„¶ç¬¬ä¸€æ¬¡è§é¢çš„æ—¶å€™æ²¡æ€Žä¹ˆèŠå¤©å„¿ï¼Œä½†æ˜¯ä»–ç»™æˆ‘çš„å°è±¡å¾ˆæ·±ã€‚åŽæ¥æˆ‘ä»¬è¿›äº†åŒä¸€å®¶å…¬å¸ï¼Œæ¯å¤©ä¸€èµ·å·¥ä½œï¼Œæ‰æ…¢æ…¢ç†Ÿæ‚‰èµ·æ¥ã€‚\nâ˜… ä»–ä»¬ä¿©æ˜¯åœ¨å…¬å¸è®¤è¯†çš„ã€‚"
+			},
+			...
+		],
+		"isPromote": false,
+		"time": 0
+	}
+]
+```
+
 
 ### get All Course Lesson Summary
  - GET /quiz/v2/all-quiz-history/{hsk}
