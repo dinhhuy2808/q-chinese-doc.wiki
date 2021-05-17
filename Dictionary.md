@@ -76,8 +76,6 @@
    "tab":"tab name"
 }
 ```
-### find Words By KeyWord (Don't use)
- - POST /dictionary/v2/find-words-by-key/{keyWord}
 
 ### Get User Dictionary
  - POST /dictionary/v2/getUserDictionary/{tab}
@@ -265,8 +263,14 @@ example body:
  - POST /dictionary/v2/addWordsToUserDictionary/{tab}/{where}
 
 ### getUserUserDictionaryCreateDate
+ - return creation dates for word
+ - Will always return nothing for table "Từ vựng tiêu chuẩn" & "Từ vựng thông dụng" 
  - POST /dictionary/v2/getUserUserDictionaryCreateDate/{tab}
-
-### savePracticeWords
- - POST /dictionary/v2/save-practice-words
-
+ - Response:
+```
+{
+    "values": [
+        "20210125"
+    ]
+}
+```
