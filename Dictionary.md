@@ -267,6 +267,7 @@ example body:
 ### addWordsToUserDictionaryFromDictionary
  - use this API to save Word in Tuvung Module
  - POST /dictionary/v2/addWordsToUserDictionary/{tab}/{where}
+ - example: /dictionary/v2/addWordsToUserDictionaryFromDictionary/Từ vựng đã lưu/Từ vựng tiêu chuẩn
  - tab: destination, where: from
  - body: 
 ```
@@ -321,6 +322,7 @@ example body:
  - return creation dates for word
  - Will always return nothing for table "Từ vựng tiêu chuẩn" & "Từ vựng thông dụng" 
  - POST /dictionary/v2/getUserUserDictionaryCreateDate/{tab}
+ - example /dictionary/v2/getUserUserDictionaryCreateDateTừ vựng đã lưu
  - Response:
 ```
 {
