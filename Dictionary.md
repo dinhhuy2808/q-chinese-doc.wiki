@@ -261,6 +261,61 @@ example body:
 
 ### addWordsToUserDictionary
  - POST /dictionary/v2/addWordsToUserDictionary/{tab}/{where}
+ - tab: destination, where: from
+ - Response: true, false
+
+### addWordsToUserDictionaryFromDictionary
+ - use this API to save Word in Tuvung Module
+ - POST /dictionary/v2/addWordsToUserDictionary/{tab}/{where}
+ - tab: destination, where: from
+ - body: 
+```
+{
+  [
+   {
+      "wordId":1,
+      "hantu":"你",
+      "pinyin":"nǐ",
+      "nghia1":"bạn, anh, chị..",
+      "hsk":1,
+      "lesson":"1",
+      "part":"1",
+      "standart":1,
+      "popular":0,
+      "tab":"Từ vựng tiêu chuẩn",
+      "place":"",
+      "isChecked":true,
+      "input":"",
+      "correctLevel":0,
+      "isHantuHidden":false,
+      "isPinyinHidden":false,
+      "isNghiaHidden":false,
+      "isAudioHidden":false
+   },
+   {
+      "wordId":8,
+      "hantu":"不",
+      "pinyin":"bù",
+      "nghia1":"không",
+      "hsk":1,
+      "lesson":"2",
+      "part":"1",
+      "standart":1,
+      "popular":0,
+      "tab":"Từ vựng tiêu chuẩn",
+      "place":"",
+      "isChecked":true,
+      "input":"",
+      "correctLevel":0,
+      "isHantuHidden":false,
+      "isPinyinHidden":false,
+      "isNghiaHidden":false,
+      "isAudioHidden":false
+   }
+ ]
+}
+```
+ - Response: true, false
 
 ### getUserUserDictionaryCreateDate
  - return creation dates for word
