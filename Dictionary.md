@@ -267,10 +267,6 @@ example body:
 ### getUserUserDictionaryCreateDate
  - POST /dictionary/v2/getUserUserDictionaryCreateDate/{tab}
 
-### getNonUserDictionary
- - POST /dictionarygetNonUserDictionary/{tab}
-
-
 ### savePracticeWords
  - POST /dictionary/v2/save-practice-words
 
