@@ -176,6 +176,83 @@
 ]
 
 ```
+### Get Raw Quiz For Test
+ - GET /quiz/v2/get-raw-test?id={hsk}-{testNo} (Exp: 2-1)
+
+- reponse:
+```
+[
+{
+        "type": "5",
+        "number": "1-5",
+        "header": {
+            "description": "A 11.1a B 11.1b C 11.1c D 11.1d E 11.1e"
+        },
+        "headingOptions": {
+            "A": {
+                "image": "https://resource.qchinese.net/images/Test/3/11.1a.png",
+                "description": ""
+            },
+            "B": {
+                "image": "https://resource.qchinese.net/images/Test/3/11.1b.png",
+                "description": ""
+            },
+            "C": {
+                "image": "https://resource.qchinese.net/images/Test/3/11.1c.png",
+                "description": ""
+            },
+            "D": {
+                "image": "https://resource.qchinese.net/images/Test/3/11.1d.png",
+                "description": ""
+            },
+            "E": {
+                "image": "https://resource.qchinese.net/images/Test/3/11.1e.png",
+                "description": ""
+            }
+        },
+        "body": [
+            {
+                "number": "1",
+                "header": {
+                    "audio": "https://resource.qchinese.net/audios/Test/3/HSK3-11 - question 3.mp3"
+                },
+                "listenContent": "女：你一直看手表，有什么着急的事情吗？\n男：我九点前必须回到办公室，经理有事情找我，再见。"
+            },
+            {
+                "number": "2",
+                "header": {
+                    "audio": "https://resource.qchinese.net/audios/Test/3/HSK3-11 - question 4.mp3"
+                },
+                "listenContent": "男：你想什么呢？要出去吗？\n女：明天同学结婚，我在想穿哪双鞋好呢。"
+            },
+            {
+                "number": "3",
+                "header": {
+                    "audio": "https://resource.qchinese.net/audios/Test/3/HSK3-11 - question 5.mp3"
+                },
+                "listenContent": "女：你每天都骑自行车上下班？\n男：是，我骑了四个月了，一共瘦了六斤。"
+            },
+            {
+                "number": "4",
+                "header": {
+                    "audio": "https://resource.qchinese.net/audios/Test/3/HSK3-11 - question 6.mp3"
+                },
+                "listenContent": "男：真的不需要吃药吗？\n女：不需要，回去多喝水，休息两天就好了。"
+            },
+            {
+                "number": "5",
+                "header": {
+                    "audio": "https://resource.qchinese.net/audios/Test/3/HSK3-11 - question 7.mp3"
+                },
+                "listenContent": "女：你看，上次出现的问题，我已经解决了。\n男：好极了！只是你要注意身体，我记得你有一个多星期没去跑步了。"
+            }
+        ],
+        "category": "NGHE",
+        "listenContent": ""
+    },
+...
+]
+```
 
 ### Get Test Summary
  - GET /quiz/tests-summary/{hsk}
