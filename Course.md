@@ -209,7 +209,7 @@
 ```
 
 ### get Raw Quiz By HSK and Lesson No
- - POST /course/v2/get-raw-quiz/{hsk}/{lesson}
+ - GET /course/v2/get-raw-quiz/{hsk}/{lesson}
 - response:
 ```
 [
