@@ -285,6 +285,55 @@
 ]
 ```
 
+### Get RAW Lesson Description
+ - GET /course/{hsk}/raw-lesson/{lesson}
+- reponse:
+```
+{
+    "previousLesson": "",
+    "nextLesson": "2",
+    "lesson": {
+        "title": "你(nǐ)好(hǎo)",
+        "lessionParts": [
+            {
+                "part": "1",
+                "description": "A：你(nǐ)好(hǎo) B：你(nǐ)好(hǎo)",
+                "audio": "http://103.92.29.71:8081/audios/BH/1/01-1.mp3"
+            },
+            {
+                "part": "2",
+                "location": "",
+                "description": "A：您(nín)好(hǎo) B：你(nǐ)们(men)好(hǎo)",
+                "audio": "http://103.92.29.71:8081/audios/BH/1/01-2.mp3"
+            },
+            {
+                "part": "3",
+                "location": "",
+                "description": "A：对(duì)不(bu)起(qǐ)！ B：没(méi)关(ɡuān)系(xi)！",
+                "audio": "http://103.92.29.71:8081/audios/BH/1/01-3.mp3"
+            }
+        ]
+    },
+    "lessonForInput": {
+        "title": "你(nǐ)好(hǎo)",
+        "lessionParts": [
+            {
+                "part": "1",
+                "content": "A：你好 B：你好"
+            },
+            {
+                "part": "2",
+                "content": "A：您好 B：你们好"
+            },
+            {
+                "part": "3",
+                "content": "A：对不起！ B：没关系！"
+            }
+        ]
+    }
+}
+```
+
 ### Get Lesson Description
  - POST /course/{hsk}/lesson/{lesson}
 - reponse:
