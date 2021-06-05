@@ -265,9 +265,13 @@
 
 ### checkResult
  - GET /quiz/v2/checkResult/{hsk}/{test}/{type}/{time}
+
  {hsk}: 1,2,3,4,5,6
+
  {test}: test number
+
  {type}: QUIZ, TEST
+
  {time}: second
 
 - response:
@@ -426,4 +430,50 @@
 		"isFinished": false
 	}
 ]
+```
+
+### Submit Quiz And Test
+ - GET /quiz/v2/submit/{hsk}/{test}/{type}/{time}
+
+ {hsk}: 1,2,3,4,5,6
+
+ {test}: test number
+
+ {type}: QUIZ, TEST
+
+ {time}: second
+
+- request:
+```
+{
+ [
+   "number": 1
+   "userAnswer": "A"
+ ],
+  ...
+}
+```
+
+- response:
+```
+{
+	"resultDetail": {
+		"hsk": 2,
+		"test": 3,
+		"score": 0,
+		"rate": 0.0,
+		"answers": [
+			{
+				"number": 1,
+				"correctAnswer": "A",
+				"userAnswer": ""
+			},
+			...
+		],
+		"listenRate": "0/15",
+		"readRate": "0/20"
+	}
+	"isPromote": false,
+	"time": 0
+}
 ```
