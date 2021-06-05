@@ -261,7 +261,14 @@ example body:
 
 ### addWordsToUserDictionary
  - POST /dictionary/v2/addWordsToUserDictionary/{tab}/{where}
- - tab: destination, where: from
+ - body: 
+```
+[id1, id2,...]
+```
+ - tab: `Từ vựng đã lưu`
+ - where: 
+   - In Course screen: `hsk-{hsk}-lesson-{lesson}-part-{part}`
+   - In Quiz or Test screen: `hsk-{hsk}-lesson-{lesson}`
  - Response: true, false
 
 ### addWordsToUserDictionaryFromDictionary
