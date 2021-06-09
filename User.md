@@ -285,3 +285,334 @@
 ### getNote
  - GET /user/v2/get-note
 
+
+### get User Detail ( Hồ Sơ Học tập tab)
+ - GET /user/v2/user-info/detail
+- reponse:
+
+```
+{
+	"user": {
+		"email": "thanpham@gmail.com",
+		"dob": 0,
+		"phone": "0981992102",
+		"name": "Hoai Than",
+		"create_time": 0,
+		"image": "",
+		"username": "",
+		"address": "",
+		"gender": "",
+		"avatar": "",
+		"userkey": "6196df7cef224a2b947f3af7ae9860c8"
+	},
+	"totalResults": [
+		{
+			"hsk": 2,
+			"totalScore": 0,
+			"totalListenScore": 0,
+			"totalReadingScore": 0,
+			"wordAmount": 0
+		}
+	],
+	"userCurrentRank": 0
+}
+```
+
+
+### get Rank (Bảng xếp hạng tab)
+ - GET /user/v2/user-info/ranks
+- reponse:
+
+```
+{
+	"ranks": [
+		{
+			"userId": 71,
+			"totalScore": 0,
+			"titleId": 0,
+			"userFullName": "Thị Thùy Trang Ngô",
+			"wordAmount": 0,
+			"hsk": 5
+		}
+	],
+	"rankingLevel": {
+		"1": [
+			{
+				"userId": 176,
+				"validChain": 0,
+				"level": 1,
+				"name": "Dam Hai Linh"
+			}
+		],
+		"2": [
+			
+			{
+				"userId": 119,
+				"validChain": 1,
+				"level": 2,
+				"name": "Phạm Quốc Vương"
+			}
+		],
+		"3": [
+			{
+				"userId": 3,
+				"validChain": 2,
+				"level": 3,
+				"name": "Diệp Đức Phát"
+			}
+		]
+	}
+}
+```
+
+
+### get User Quiz History (Tien trình luyện tập tab)
+ - GET /user/v2/user-info/quiz-history
+- reponse:
+
+```
+{
+
+	"quizResultDetail": [
+		{
+			"resultDetail": {
+				"id":1234,
+				"hsk": 2,
+				"test": 2,
+				"score": 0,
+				"rate": 0.0,
+				"listenRate": "0/15",
+				"readRate": "0/20"
+			},
+			...
+}
+```
+
+
+### get User Test History (Tien trình thăng cấp tab)
+ - GET /user/v2/user-info/test-history
+- reponse:
+
+```
+{
+
+	"testResultDetail": [
+		{
+			"resultDetail": {
+				"id":1234,
+				"hsk": 2,
+				"test": 2,
+				"score": 0,
+				"rate": 0.0,
+				"listenRate": "0/15",
+				"readRate": "0/20"
+			},
+			...
+}
+```
+
+
+### get User Test Answer detail
+ - GET /user/v2/user-info/raw-test-answer-detail/{id}
+- reponse:
+
+```
+{
+	"testResultDetail": [
+		{
+			"resultDetail": {
+				"id": 1234,
+				"hsk": 2,
+				"test": 2,
+				"score": 0,
+				"rate": 0.0,
+				"answers": [
+					{
+						"number": 1,
+						"correctAnswer": "E",
+						"userAnswer": ""
+					}
+				],
+				"listenRate": "0/15",
+				"readRate": "0/20"
+			},
+			"questionDescription": [
+				{
+					"type": "5",
+					"number": "1-5",
+					"header": {
+						"description": "A 11.1a B 11.1b C 11.1c D 11.1d E 11.1e"
+					},
+					"headingOptions": {
+						"A": {
+							"image": "https://resource.qchinese.net/images/Test/3/11.1a.png",
+							"description": ""
+						},
+						"B": {
+							"image": "https://resource.qchinese.net/images/Test/3/11.1b.png",
+							"description": ""
+						},
+						"C": {
+							"image": "https://resource.qchinese.net/images/Test/3/11.1c.png",
+							"description": ""
+						},
+						"D": {
+							"image": "https://resource.qchinese.net/images/Test/3/11.1d.png",
+							"description": ""
+						},
+						"E": {
+							"image": "https://resource.qchinese.net/images/Test/3/11.1e.png",
+							"description": ""
+						}
+					},
+					"body": [
+						{
+							"number": "1",
+							"header": {
+								"audio": "https://resource.qchinese.net/audios/Test/3/HSK3-11 - question 3.mp3"
+							},
+							"listenContent": "女：你一直看手表，有什么着急的事情吗？\n男：我九点前必须回到办公室，经理有事情找我，再见。"
+						},
+						{
+							"number": "2",
+							"header": {
+								"audio": "https://resource.qchinese.net/audios/Test/3/HSK3-11 - question 4.mp3"
+							},
+							"listenContent": "男：你想什么呢？要出去吗？\n女：明天同学结婚，我在想穿哪双鞋好呢。"
+						},
+						{
+							"number": "3",
+							"header": {
+								"audio": "https://resource.qchinese.net/audios/Test/3/HSK3-11 - question 5.mp3"
+							},
+							"listenContent": "女：你每天都骑自行车上下班？\n男：是，我骑了四个月了，一共瘦了六斤。"
+						},
+						{
+							"number": "4",
+							"header": {
+								"audio": "https://resource.qchinese.net/audios/Test/3/HSK3-11 - question 6.mp3"
+							},
+							"listenContent": "男：真的不需要吃药吗？\n女：不需要，回去多喝水，休息两天就好了。"
+						},
+						{
+							"number": "5",
+							"header": {
+								"audio": "https://resource.qchinese.net/audios/Test/3/HSK3-11 - question 7.mp3"
+							},
+							"listenContent": "女：你看，上次出现的问题，我已经解决了。\n男：好极了！只是你要注意身体，我记得你有一个多星期没去跑步了。"
+						}
+					],
+					"category": "NGHE",
+					"listenContent": ""
+				},...
+			],
+			"submitDate": "2021-05-15 10:36:29.0",
+			"isPromote": false,
+			"time": 5
+		},...
+	]
+}
+```
+
+
+### get User Quiz Answer detail
+ - GET /user/v2/user-info/raw-quiz-answer-detail/{id}
+- reponse:
+
+```
+{
+	"quizResultDetail": [
+		{
+			"resultDetail": {
+				"id": 1234,
+				"hsk": 2,
+				"test": 2,
+				"score": 0,
+				"rate": 0.0,
+				"answers": [
+					{
+						"number": 1,
+						"correctAnswer": "E",
+						"userAnswer": ""
+					}
+				],
+				"listenRate": "0/15",
+				"readRate": "0/20"
+			},
+			"questionDescription": [
+				{
+					"type": "5",
+					"number": "1-5",
+					"header": {
+						"description": "A 11.1a B 11.1b C 11.1c D 11.1d E 11.1e"
+					},
+					"headingOptions": {
+						"A": {
+							"image": "https://resource.qchinese.net/images/Test/3/11.1a.png",
+							"description": ""
+						},
+						"B": {
+							"image": "https://resource.qchinese.net/images/Test/3/11.1b.png",
+							"description": ""
+						},
+						"C": {
+							"image": "https://resource.qchinese.net/images/Test/3/11.1c.png",
+							"description": ""
+						},
+						"D": {
+							"image": "https://resource.qchinese.net/images/Test/3/11.1d.png",
+							"description": ""
+						},
+						"E": {
+							"image": "https://resource.qchinese.net/images/Test/3/11.1e.png",
+							"description": ""
+						}
+					},
+					"body": [
+						{
+							"number": "1",
+							"header": {
+								"audio": "https://resource.qchinese.net/audios/Test/3/HSK3-11 - question 3.mp3"
+							},
+							"listenContent": "女：你一直看手表，有什么着急的事情吗？\n男：我九点前必须回到办公室，经理有事情找我，再见。"
+						},
+						{
+							"number": "2",
+							"header": {
+								"audio": "https://resource.qchinese.net/audios/Test/3/HSK3-11 - question 4.mp3"
+							},
+							"listenContent": "男：你想什么呢？要出去吗？\n女：明天同学结婚，我在想穿哪双鞋好呢。"
+						},
+						{
+							"number": "3",
+							"header": {
+								"audio": "https://resource.qchinese.net/audios/Test/3/HSK3-11 - question 5.mp3"
+							},
+							"listenContent": "女：你每天都骑自行车上下班？\n男：是，我骑了四个月了，一共瘦了六斤。"
+						},
+						{
+							"number": "4",
+							"header": {
+								"audio": "https://resource.qchinese.net/audios/Test/3/HSK3-11 - question 6.mp3"
+							},
+							"listenContent": "男：真的不需要吃药吗？\n女：不需要，回去多喝水，休息两天就好了。"
+						},
+						{
+							"number": "5",
+							"header": {
+								"audio": "https://resource.qchinese.net/audios/Test/3/HSK3-11 - question 7.mp3"
+							},
+							"listenContent": "女：你看，上次出现的问题，我已经解决了。\n男：好极了！只是你要注意身体，我记得你有一个多星期没去跑步了。"
+						}
+					],
+					"category": "NGHE",
+					"listenContent": ""
+				},...
+			],
+			"submitDate": "2021-05-15 10:36:29.0",
+			"isPromote": false,
+			"time": 5
+		},...
+	]
+}
+```
