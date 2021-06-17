@@ -273,7 +273,7 @@ example body:
 
 ### addWordsToUserDictionaryFromDictionary
  - use this API to save Word in Tuvung Module
- - POST /dictionary/v2/addWordsToUserDictionary/{tab}/{where}
+ - POST /dictionary/v2/addWordsToUserDictionaryFromDictionary/{tab}/{where}
  - example: /dictionary/v2/addWordsToUserDictionaryFromDictionary/Từ vựng đã lưu/Từ vựng tiêu chuẩn
  - tab: destination, where: from
  - body: 
