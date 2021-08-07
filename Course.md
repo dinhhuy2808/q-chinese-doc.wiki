@@ -516,7 +516,7 @@
 ]
 ```
 ### Get number of Grammar part
- - POST /course/get-course-by-part-by-hsk-lesson/{hsk}/{lesson}
+ - GET /course/get-course-by-part-by-hsk-lesson/{hsk}/{lesson}
  - Chỉ dùng gammarPart
 - response:
 ```
@@ -525,7 +525,7 @@
 ]
 ```
 ### Get Grammar part
- - POST /course/v2/grammar/{hsk}/{lesson}/{part}
+ - GET /course/v2/grammar/{hsk}/{lesson}/{part}
 - response:
 ```
 [
