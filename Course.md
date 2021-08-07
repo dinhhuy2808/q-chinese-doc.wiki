@@ -524,7 +524,6 @@
 	{"course":{"id":17,"hsk":2,"lesson":"2","title":"我每天六点起床","part":4,"grammarPart":3}}
 ]
 ```
-```
 ### Get Grammar part
  - POST /course/v2/grammar/{hsk}/{lesson}/{part}
 - response:
