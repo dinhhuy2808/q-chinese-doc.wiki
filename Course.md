@@ -515,3 +515,21 @@
 	}
 ]
 ```
+### Get number of Grammar part
+ - POST /course/get-course-by-part-by-hsk-lesson/{hsk}/{lesson}
+ - Chỉ dùng gammarPart
+- response:
+```
+[
+	{"course":{"id":17,"hsk":2,"lesson":"2","title":"我每天六点起床","part":4,"grammarPart":3}}
+]
+```
+```
+### Get Grammar part
+ - POST /course/v2/grammar/{hsk}/{lesson}/{part}
+- response:
+```
+[
+	{"hsk":2,"lesson":"2","part":"1","content":"\u003ch3 style\u003d\"text-align:center;\"\u003e用“是不是”的问句\u003c/h3\u003e\u003ch3 style\u003d\"text-align:center;\"\u003eCâu hỏi với是不是\u003c/h3\u003e\u003cp\u003e\u0026nbsp;\u003c/p\u003e\u003cp\u003e如果提问的人对某个事实或者情况有比较肯定的估计，为了进一步得到证实、就可以用这种疑问句提问。“是不是”一般用在谓语前面，也可以用在句首或者句尾。例如：\u003c/p\u003e\u003cp\u003eKhi đặt câu hỏi, nếu có sự phỏng đoán khá chắc chắn về một sự việc hay tình huống nào đó thì ta có thể sử dụng mẫu câu này để khẳng định điều mình suy đoán. 是不是 thường được dùng trước vị ngữ nhưng cũng có thể đứng ở đầu hay cuối câu. Ví dụ\u003c/p\u003e\u003cp\u003e\u0026nbsp;\u003c/p\u003e\u003cp\u003e（1）你很少生病、是不是喜欢运动? ~ Bạn rất ít khi bị bệnh, chắc là thích tập thể dục phải không?\u003c/p\u003e\u003cp\u003e（2）是不是明天爸爸休息? Chắc là ba ngày mai sẽ nghỉ phải không?\u003c/p\u003e\u003cp\u003e（3）我们星期一去北京、是不是? ~ Chúng ta thứ Hai đi Bắc Kinh, có phải hay không?\u003c/p\u003e"}
+]
+```
