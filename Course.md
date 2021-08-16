@@ -531,4 +531,28 @@
 [
 	{"hsk":2,"lesson":"2","part":"1","content":"\u003ch3 style\u003d\"text-align:center;\"\u003e用“是不是”的问句\u003c/h3\u003e\u003ch3 style\u003d\"text-align:center;\"\u003eCâu hỏi với是不是\u003c/h3\u003e\u003cp\u003e\u0026nbsp;\u003c/p\u003e\u003cp\u003e如果提问的人对某个事实或者情况有比较肯定的估计，为了进一步得到证实、就可以用这种疑问句提问。“是不是”一般用在谓语前面，也可以用在句首或者句尾。例如：\u003c/p\u003e\u003cp\u003eKhi đặt câu hỏi, nếu có sự phỏng đoán khá chắc chắn về một sự việc hay tình huống nào đó thì ta có thể sử dụng mẫu câu này để khẳng định điều mình suy đoán. 是不是 thường được dùng trước vị ngữ nhưng cũng có thể đứng ở đầu hay cuối câu. Ví dụ\u003c/p\u003e\u003cp\u003e\u0026nbsp;\u003c/p\u003e\u003cp\u003e（1）你很少生病、是不是喜欢运动? ~ Bạn rất ít khi bị bệnh, chắc là thích tập thể dục phải không?\u003c/p\u003e\u003cp\u003e（2）是不是明天爸爸休息? Chắc là ba ngày mai sẽ nghỉ phải không?\u003c/p\u003e\u003cp\u003e（3）我们星期一去北京、是不是? ~ Chúng ta thứ Hai đi Bắc Kinh, có phải hay không?\u003c/p\u003e"}
 ]
+
 ```
+### Get Manipulate part (Van Dung)
+ - GET /course/v2/manipulate/{hsk}/{lesson}/{part}
+- response:
+```
+[
+{"hsk":2,"lesson":"1","part":1,"content":"\u003ch3 style\u003d\"text-align:center;\"\u003e\u003cspan style\u003d\"background-color:transparent;color:#000000;font-family:SimSun;\"\u003e\u003cstrong\u003e双人活动\u003c/strong\u003e\u003c/span\u003e\u003c/h3\u003e\u003ch3 style\u003d\"text-align:center;\"\u003e\u003cspan style\u003d\"background-color:transparent;color:#000000;\"\u003e\u003cstrong\u003eHoạt động theo cặp\u003c/strong\u003e\u003c/span\u003e\u003c/h3\u003e\u003cp\u003e\u003cspan class\u003d\"text-huge\" style\u003d\"background-color:transparent;color:#000000;font-family:SimSun;\"\u003e两人一组，询问对方一天的生活。\u003c/span\u003e\u003c/p\u003e\u003cp\u003e\u003cspan style\u003d\"background-color:transparent;color:#000000;\"\u003eHai người ghép thành cặp và hỏi nhau về các hoạt động thường ngày.\u003c/span\u003e\u003c/p\u003e\u003cp\u003e\u003cbr\u003e\u0026nbsp;\u003c/p\u003e\u003cp\u003e\u003cspan style\u003d\"background-color:transparent;color:#000000;font-family:SimSun;\"\u003e例如：A：你每天几点吃早饭？\u003c/span\u003e\u003c/p\u003e\u003cp\u003e\u003cspan style\u003d\"background-color:transparent;color:#000000;font-family:SimSun;\"\u003e\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;B：我......\u003c/span\u003e\u003c/p\u003e\u003cp\u003e\u003cspan style\u003d\"background-color:transparent;color:#000000;font-family:SimSun;\"\u003e\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;A：你每天什么时候运动？\u003c/span\u003e\u003c/p\u003e\u003cp\u003e\u003cspan style\u003d\"background-color:transparent;color:#000000;font-family:SimSun;\"\u003e\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;\u0026nbsp;B：......\u003c/span\u003e\u003c/p\u003e\u003cp\u003e\u003cbr\u003e\u0026nbsp;\u003c/p\u003e"}
+]
+```
+### Get User Manipulate part (Van Dung)
+ - GET /course/v2/user-manipulate/{hsk}/{lesson}/{part}
+- response:
+```
+[
+{"id":5,"userId":3,"value":"\u003cp\u003e\u003cspan class\u003d\"text-huge\" style\u003d\"font-family:SimSun;\"\u003e你好 我是林国强。 我是越南人. 生活\u003c/span\u003e\u003c/p\u003e","hsk":2,"lesson":"1","part":1}
+]
+```
+### Post User Manipulate part (Van Dung)
+ - POST /course/v2/user-manipulate
+- response:
+```
+[
+
+]
