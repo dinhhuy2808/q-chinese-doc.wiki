@@ -551,8 +551,19 @@
 ```
 ### Post User Manipulate part (Van Dung)
  - POST /course/v2/user-manipulate
-- response:
+ - Body:
 ```
+{
+   "hsk": 1,
+   "lesson": "1",
+   "part":"1",
+   "value": "<p><span class="text-huge" style="font-family:SimSun;">你好 我是林国强。 我是越南人. 生活</span></p>",
+}
+```
+{
+}
+ - response:
 [
 
 ]
+```
