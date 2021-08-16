@@ -515,13 +515,13 @@
 	}
 ]
 ```
-### Get number of Grammar part
+### Get number of Grammar and Manipulate part
  - GET /course/get-course-by-part-by-hsk-lesson/{hsk}/{lesson}
  - Chỉ dùng gammarPart
 - response:
 ```
 [
-	{"course":{"id":17,"hsk":2,"lesson":"2","title":"我每天六点起床","part":4,"grammarPart":3}}
+	{"course":{"id":17,"hsk":2,"lesson":"2","title":"我每天六点起床","part":4,"grammarPart":3,"manipulatePart":0}}
 ]
 ```
 ### Get Grammar part
@@ -560,10 +560,8 @@
    "value": "<p><span class="text-huge" style="font-family:SimSun;">你好 我是林国强。 我是越南人. 生活</span></p>",
 }
 ```
-{
-}
- - response:
+- response:
+```
 [
-
 ]
 ```
