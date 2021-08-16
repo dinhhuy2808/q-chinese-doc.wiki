@@ -517,7 +517,7 @@
 ```
 ### Get number of Grammar and Manipulate part
  - GET /course/get-course-by-part-by-hsk-lesson/{hsk}/{lesson}
- - Chỉ dùng gammarPart
+ - Chỉ dùng gammarPart va manipulatePart
 - response:
 ```
 [
